@@ -47,7 +47,8 @@ let power = 0.1; // each click gives 0.1 tokens initially
 let upgradeCost = 10;
 let petMultiplier = 1;
 let petRarity = "No Pet";
-let username = "";
+let username = "Gandalf
+  ";
 let rebirths = 0;
 let rebirthPowerBonus = 1;
 
